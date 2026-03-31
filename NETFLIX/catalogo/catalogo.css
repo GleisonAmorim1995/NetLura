@@ -1,0 +1,622 @@
+/* Variáveis CSS para cores temáticas da Netflix */
+:root {
+    /* Cor vermelha característica da Netflix */
+    --netflix-red: #E50914;
+    /* Fundo escuro para o tema */
+    --dark-bg: #141414;
+    /* Cor do texto principal */
+    --text-color: #ffffff;
+}
+
+/* Reset global para remover margens e paddings padrão */
+* {
+    /* Remove margem padrão de todos os elementos */
+    margin: 0;
+    /* Remove padding padrão de todos os elementos */
+    padding: 0;
+    /* Define box-sizing para incluir bordas e padding no tamanho total */
+    box-sizing: border-box;
+}
+
+/* Estilos base do corpo da página */
+body {
+    /* Família de fontes para legibilidade */
+    font-family: 'Roboto', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    /* Fundo escuro temático */
+    background-color: var(--dark-bg);
+    /* Cor do texto */
+    color: var(--text-color);
+    /* Previne rolagem horizontal */
+    overflow-x: hidden;
+}
+
+/* Estilos para links */
+a {
+    /* Remove sublinhado padrão */
+    text-decoration: none;
+    /* Cor padrão dos links */
+    color: #e5e5e5;
+    /* Transição suave para hover */
+    transition: color 0.3s;
+}
+
+a:hover {
+    /* Cor dos links ao passar o mouse */
+    color: #b3b3b3;
+}
+
+/* Barra de navegação fixa no topo */
+.navbar {
+    /* Posicionamento fixo no topo */
+    position: fixed;
+    /* Alinhado ao topo */
+    top: 0;
+    /* Largura total da tela */
+    width: 100%;
+    /* Layout flexível horizontal */
+    display: flex;
+    /* Espaçamento entre elementos */
+    justify-content: space-between;
+    /* Alinhamento vertical central */
+    align-items: center;
+    /* Padding interno */
+    padding: 0 4%;
+    /* Altura da barra */
+    height: 70px;
+    /* Z-index alto para sobrepor conteúdo */
+    z-index: 1000;
+    /* Fundo escuro */
+    background-color: var(--dark-bg);
+}
+
+/* Lado esquerdo da navbar */
+.navbar-left,
+/* Lado direito da navbar */
+.navbar-right {
+    /* Layout flexível */
+    display: flex;
+    /* Alinhamento vertical central */
+    align-items: center;
+    /* Espaçamento entre itens */
+    gap: 20px;
+}
+
+/* Logo da Netflix */
+.logo {
+    /* Largura do logo */
+    width: 92px;
+    /* Margem direita */
+    margin-right: 25px;
+    /* Cursor de ponteiro */
+    cursor: pointer;
+}
+
+/* Lista de links de navegação */
+.nav-links {
+    /* Remove marcadores da lista */
+    list-style: none;
+    /* Layout flexível horizontal */
+    display: flex;
+    /* Espaçamento entre links */
+    gap: 20px;
+    /* Tamanho da fonte */
+    font-size: 13px;
+}
+
+/* Link ativo na navegação */
+.nav-links .active {
+    /* Peso da fonte em negrito */
+    font-weight: bold;
+    /* Cor branca para destaque */
+    color: white;
+}
+
+/* Ícones na navbar */
+.icon {
+    /* Tamanho da fonte dos ícones */
+    font-size: 20px;
+    /* Cursor de ponteiro */
+    cursor: pointer;
+}
+
+/* Link para modo infantil */
+.kids-link {
+    /* Tamanho da fonte */
+    font-size: 14px;
+}
+
+/* Container de notificações */
+.nav-notification {
+    /* Posicionamento relativo para badge */
+    position: relative;
+    /* Cursor de ponteiro */
+    cursor: pointer;
+}
+
+/* Badge de notificação */
+.notification-badge {
+    /* Posicionamento absoluto */
+    position: absolute;
+    /* Posição superior */
+    top: -5px;
+    /* Posição direita */
+    right: -8px;
+    /* Fundo vermelho Netflix */
+    background-color: var(--netflix-red);
+    /* Cor do texto */
+    color: white;
+    /* Tamanho da fonte */
+    font-size: 10px;
+    /* Peso da fonte */
+    font-weight: bold;
+    /* Forma circular */
+    border-radius: 50%;
+    /* Largura do badge */
+    width: 16px;
+    /* Altura do badge */
+    height: 16px;
+    /* Centralização do conteúdo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Menu de perfil */
+.profile-menu {
+    /* Layout flexível */
+    display: flex;
+    /* Alinhamento vertical */
+    align-items: center;
+    /* Espaçamento */
+    gap: 5px;
+    /* Cursor de ponteiro */
+    cursor: pointer;
+}
+
+/* Ícone do perfil */
+.profile-icon {
+    /* Largura do ícone */
+    width: 32px;
+    /* Bordas arredondadas */
+    border-radius: 4px;
+}
+
+/* Container dos sliders/carrosséis */
+.sliders-container {
+    /* Padding lateral */
+    padding: 0 4%;
+    /* Padding superior para navbar fixa */
+    padding-top: 100px;
+    /* Posicionamento relativo */
+    position: relative;
+    /* Z-index para sobrepor */
+    z-index: 3;
+    /* Padding inferior */
+    padding-bottom: 100px;
+}
+
+/* Seção de slider */
+.slider-section {
+    /* Margem inferior */
+    margin-bottom: 3.5vw;
+}
+
+/* Cabeçalho do slider */
+.slider-header {
+    /* Layout flexível */
+    display: flex;
+    /* Justificação do espaço */
+    justify-content: space-between;
+    /* Alinhamento inferior */
+    align-items: flex-end;
+    /* Margem inferior */
+    margin-bottom: 12px;
+}
+
+/* Título do slider */
+.slider-title {
+    /* Tamanho responsivo */
+    font-size: 1.25vw;
+    /* Peso da fonte */
+    font-weight: bold;
+    /* Cor do texto */
+    color: #e5e5e5;
+    /* Altura da linha */
+    line-height: 1.25vw;
+}
+
+/* Indicadores do slider */
+.slider-indicators {
+    /* Layout flexível */
+    display: flex;
+    /* Espaçamento */
+    gap: 2px;
+    /* Margem inferior */
+    margin-bottom: 4px;
+}
+
+/* Cada indicador */
+.slider-indicators div {
+    /* Largura */
+    width: 12px;
+    /* Altura */
+    height: 2px;
+    /* Fundo padrão */
+    background-color: #4d4d4d;
+}
+
+/* Indicador ativo */
+.slider-indicators div.active {
+    /* Fundo ativo */
+    background-color: #aaa;
+}
+
+/* Linha de filmes */
+.movie-row {
+    /* Layout flexível */
+    display: flex;
+    /* Espaçamento entre cartões */
+    gap: 8px;
+    /* Overflow visível para expansão */
+    overflow-x: visible;
+    /* Padding para expansão */
+    padding: 10px 4% 50px 4%;
+    /* Margem negativa para compensar */
+    margin: 0 -4%;
+    /* Rolagem suave */
+    scroll-behavior: smooth;
+    /* Esconde scrollbar no Firefox */
+    scrollbar-width: none;
+}
+
+/* Esconde scrollbar no Webkit */
+.movie-row::-webkit-scrollbar {
+    /* Display none */
+    display: none;
+}
+
+/* Cartão de filme */
+.movie-card {
+    /* Largura mínima */
+    min-width: 250px;
+    /* Largura fixa */
+    width: 250px;
+    /* Altura */
+    height: 140px;
+    /* Fundo */
+    background-color: #222;
+    /* Bordas arredondadas */
+    border-radius: 4px;
+    /* Cursor de ponteiro */
+    cursor: pointer;
+    /* Transição suave */
+    transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0s, border-radius 0.3s 0s, z-index 0s 0.3s, box-shadow 0.3s 0s;
+    /* Posicionamento relativo */
+    position: relative;
+    /* Z-index padrão */
+    z-index: 1;
+    /* Origem da transformação */
+    transform-origin: center center;
+}
+
+/* Modificador para origem esquerda */
+.movie-card.origin-left {
+    /* Origem no centro esquerdo */
+    transform-origin: left center;
+}
+
+/* Modificador para origem direita */
+.movie-card.origin-right {
+    /* Origem no centro direito */
+    transform-origin: right center;
+}
+
+/* Hover no cartão */
+.movie-card:hover {
+    /* Escala e translação */
+    transform: scale(1.6) translateY(-5%);
+    /* Z-index alto */
+    z-index: 99;
+    border-radius: 6px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.9);
+    transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.6s, border-radius 0.3s 0.6s, box-shadow 0.3s 0.6s, z-index 0s 0s;
+}
+
+.movie-card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: opacity 0.3s ease, border-radius 0.3s;
+    z-index: 2;
+}
+
+.movie-card iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    border-radius: 4px;
+    transition: opacity 0.3s ease, border-radius 0.3s;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.movie-card iframe.playing {
+    opacity: 1;
+    z-index: 3;
+    border-radius: 6px 6px 0 0;
+}
+
+.movie-card:hover img {
+    border-radius: 6px 6px 0 0;
+    transition: border-radius 0s 0.6s;
+}
+
+.movie-card img.playing-video {
+    opacity: 0;
+}
+
+/* Card Details Modal */
+.card-details {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #181818;
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+    padding: 18px 16px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s 0s, visibility 0.3s 0s;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.9);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 2;
+    cursor: default;
+}
+
+.movie-card:hover .card-details {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.2s 0.6s, visibility 0s 0.6s;
+}
+
+.details-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left-buttons,
+.right-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #2b2b2b;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.btn-icon:hover {
+    border-color: white;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.btn-play-icon {
+    background-color: white;
+    color: black;
+    border: none;
+}
+
+.btn-play-icon:hover {
+    background-color: #e6e6e6;
+}
+
+.btn-play-icon i {
+    margin-left: 2px;
+}
+
+.details-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.match-score {
+    color: #46d369;
+}
+
+.age-badge {
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+    padding: 1px 3px;
+    border-radius: 2px;
+    font-family: Arial, sans-serif;
+}
+
+.age-badge.red-accent {
+    background-color: #d32f2f;
+    border: none;
+    font-weight: bold;
+}
+
+.resolution {
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 1px 3px;
+    border-radius: 2px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.duration {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.details-tags {
+    display: flex;
+    gap: 6px;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.9);
+    margin-top: 4px;
+}
+
+.details-tags span:not(:last-child)::after {
+    content: "•";
+    color: #666;
+    margin-left: 6px;
+}
+
+/* Badges */
+.badge-top10 {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 22px;
+    height: 28px;
+    background-color: var(--netflix-red);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    z-index: 4;
+    border-bottom-left-radius: 2px;
+    box-shadow: -2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.badge-top10 span.top {
+    font-size: 7px;
+    letter-spacing: 0.5px;
+    line-height: 8px;
+}
+
+.badge-top10 span.number {
+    font-size: 13px;
+    line-height: 13px;
+}
+
+.badge-bottom {
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 2px 4px;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 2px;
+    z-index: 4;
+    white-space: nowrap;
+    text-transform: uppercase;
+}
+
+.movie-card.has-progress .badge-bottom {
+    bottom: 12px;
+}
+
+.badge-bottom.red {
+    background-color: var(--netflix-red);
+    color: white;
+}
+
+.badge-bottom.white {
+    background-color: white;
+    color: black;
+}
+
+/* Progress bar */
+.progress-bar-container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: rgba(100, 100, 100, 0.7);
+    z-index: 5;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.progress-value {
+    height: 100%;
+    background-color: var(--netflix-red);
+    border-bottom-left-radius: 4px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .movie-card {
+        min-width: 200px;
+        width: 200px;
+        height: 112px;
+    }
+
+    .slider-title {
+        font-size: 4vw;
+        line-height: 4.5vw;
+    }
+}
+
+/* Footer */
+footer {
+    padding: 0 4%;
+    color: #737373;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.footer-content {
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.footer-content p {
+    margin-bottom: 30px;
+}
+
+.footer-links {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 15px;
+}
+
+.footer-links a {
+    color: #737373;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

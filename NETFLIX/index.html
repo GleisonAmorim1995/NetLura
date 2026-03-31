@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Meta tags para compatibilidade de charset e responsividade -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Descrição para SEO e acessibilidade -->
+    <meta name="description" content="Selecione um perfil para assistir à Netflix.">
+    <!-- Título da página -->
+    <title>Seleção de Perfis - Netflix</title>
+    <!-- Vincula arquivo de estilos CSS -->
+    <link rel="stylesheet" href="/assets/styles.css">
+    <!-- Carrega o script JavaScript para modo claro/escuro -->
+    <script src="/assets/script.js" defer></script>
+</head>
+<body>
+    <!-- Conteúdo principal da página -->
+    <main>
+        <!-- Título principal da página -->
+        <h1>Quem está assistindo?</h1>
+        <!-- Botão para alternar entre modo escuro e claro -->
+        <button id="theme-toggle" aria-label="Alternar entre modo escuro e claro">🌙</button>
+        <!-- Navegação de perfis disponíveis -->
+        <nav>
+            <ul class="profiles" aria-label="Perfis disponíveis">
+                <!-- Item de perfil 1 -->
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" aria-label="Selecionar perfil Gleison Amorim" onclick="selecionarPerfil('Gleison Amorim', '/assets/perfil-1.jpg')">
+                        <figure>
+                            <img src="/assets/perfil-1.jpg" alt="Imagem em cartoon de uma pessoa com boné azul representando o perfil de Gleison Amorim">
+                            <figcaption>Gleison Amorim</figcaption>
+                        </figure>
+                    </a>
+                </li>
+                <!-- Item de perfil 2 -->
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" aria-label="Selecionar perfil Anna Kelly" onclick="selecionarPerfil('Anna Kelly', '/assets/perfil-2.jpg')">
+                        <figure>
+                            <img src="/assets/perfil-2.jpg" alt="Imagem em cartoon de um boné azul representando o perfil de Anna Kelly">
+                            <figcaption>Anna Kelly</figcaption>
+                        </figure>
+                    </a>
+                </li>
+                <!-- Item de perfil 3 -->
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" aria-label="Selecionar perfil Leticia Amorim" onclick="selecionarPerfil('Letícia Amorim', '/assets/perfil-3.png')">
+                        <figure>
+                            <img src="/assets/perfil-3.png" alt="Imagem em cartoon de uma mulher segurando um pássaro representando o perfil de Leticia Amorim">
+                            <figcaption>Letícia Amorim</figcaption>
+                        </figure>
+                    </a>
+                </li>
+                <!-- Item de perfil 4 -->
+                <li class="profile">
+                    <a href="catalogo/catalogo.html" aria-label="Selecionar perfil Jessica Amorim" onclick="selecionarPerfil('Jéssica Amorim', '/assets/perfil-4.png')">
+                        <figure>
+                            <img src="/assets/perfil-4.png" alt="Imagem em cartoon de uma pessoa com boné azul representando o perfil de Jéssica Amorim">
+                            <figcaption>Jéssica Amorim</figcaption>
+                        </figure>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </main>
+
+    <script>
+        // Função para selecionar um perfil e armazenar no localStorage
+        function selecionarPerfil(nome, imagem) {
+            // Armazena o nome do perfil ativo
+            localStorage.setItem('perfilAtivoNome', nome);
+            // Armazena a imagem do perfil ativo
+            localStorage.setItem('perfilAtivoImagem', imagem);
+        }
+    </script>
+    <script src="index.js/index.js"></script>
+</body>
+</html>

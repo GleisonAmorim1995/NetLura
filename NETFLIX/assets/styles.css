@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* CSS Custom Properties for consistent theming */
+:root {
+    /* Cor de fundo principal do site */
+    --background-color: #000;
+    /* Cor do texto principal do site */
+    --text-color: #fff;
+    /* Cor de destaque para hover/foco */
+    --accent-color: #e50914;
+    /* Fonte padrão do projeto */
+    --font-family: 'Roboto', sans-serif;
+}
+
+/* Light mode overrides */
+.light-mode {
+    /* Cor de fundo clara */
+    --background-color: #fff;
+    /* Cor do texto escura */
+    --text-color: #000;
+    /* Cor de destaque ajustada para light mode */
+    --accent-color: #e50914;
+}
+
+/* Global reset and base styles */
+body {
+    /* Remove margem padrão do browser */
+    margin: 0;
+    /* Espaço interno para evitar conteúdo colado nas bordas em mobile */
+    padding: 0.75rem;
+    /* Aplica cor de fundo do tema */
+    background-color: var(--background-color);
+    /* Aplica cor de texto do tema */
+    color: var(--text-color);
+    /* Aplica família de fonte definida em :root */
+    font-family: var(--font-family);
+    /* Altura mínima da viewport para manter centralização mantendo rolagem natural */
+    min-height: 100vh;
+    /* Define layout flex para centralizar conteúdo */
+    display: flex;
+    /* Centraliza horizontalmente o conteúdo */
+    justify-content: center;
+    /* Centraliza verticalmente o conteúdo */
+    align-items: center;
+}
+
+/* Main content container */
+main {
+    /* Centraliza o texto dentro do main */
+    text-align: center;
+    /* Largura máxima para evitar linhas muito largas em telas grandes */
+    max-width: 1000px;
+    /* Ocupa toda largura disponível até o limite */
+    width: 100%;
+}
+
+/* Page heading */
+h1 {
+    /* Tamanho do texto responsivo entre 1.8rem e 3rem */
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    /* Espaçamento abaixo do título */
+    margin-bottom: clamp(1rem, 3vw, 2rem);
+    /* Cor de texto do título vindo do tema */
+    color: var(--text-color);
+}
+
+/* Theme toggle button */
+#theme-toggle {
+    /* Aparência de botão toggle */
+    position: relative;
+    /* Largura e altura do toggle */
+    width: 60px;
+    height: 30px;
+    /* Borda arredondada para forma de toggle */
+    border-radius: 15px;
+    /* Fundo do toggle */
+    background-color: rgba(255, 255, 255, 0.2);
+    /* Remove borda padrão */
+    border: 2px solid var(--accent-color);
+    /* Cursor de ponteiro */
+    cursor: pointer;
+    /* Transição suave */
+    transition: background-color 0.3s;
+    /* Centraliza conteúdo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Tamanho da fonte para ícone */
+    font-size: 1.2rem;
+}
+
+#theme-toggle:hover {
+    /* Fundo mais destacado ao passar o mouse */
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.light-mode #theme-toggle {
+    /* Fundo ajustado para light mode */
+    background-color: rgba(0, 0, 0, 0.1);
+    border-color: var(--accent-color);
+}
+
+.light-mode #theme-toggle:hover {
+    /* Hover para light mode */
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* Profiles list container */
+.profiles {
+    /* Exibe perfis em flexível layout */
+    display: flex;
+    /* Permite quebra de linha quando não cabe horizontalmente */
+    flex-wrap: wrap;
+    /* Centraliza perfis dentro do container */
+    justify-content: center;
+    /* Espaço entre perfis */
+    gap: clamp(1rem, 2vw, 2rem);
+    /* Remove marcadores padrão da lista */
+    list-style: none;
+    /* Remove padding padrão da lista */
+    padding: 0;
+}
+
+/* Individual profile item */
+.profile {
+    /* Centraliza conteúdo de cada perfil */
+    text-align: center;
+    /* Indica interatividade (clicável) */
+    cursor: pointer;
+    /* Suaviza transformação ao passar o mouse */
+    transition: transform 0.3s;
+    /* Espaçamento interno para esconder clique maior em touch */
+    padding: 0.5rem;
+}
+
+.profile:hover,
+.profile:focus,
+.profile a:hover,
+.profile a:focus {
+    /* Aumenta o perfil para feedback visual */
+    transform: scale(1.1);
+}
+
+/* Profile image */
+.profile img {
+    /* Largura responsiva com limites */
+    width: clamp(100px, 13vw, 150px);
+    /* Altura responsiva com limites */
+    height: clamp(100px, 13vw, 150px);
+    /* Faz a imagem redonda */
+    border-radius: 50%;
+    /* Borda inicial transparente para transição */
+    border: 3px solid transparent;
+    /* Suaviza a transição da borda */
+    transition: border-color 0.3s;
+}
+
+.profile:hover img,
+.profile:focus img {
+    /* Muda a cor da borda ao passar o mouse/focar */
+    border-color: var(--accent-color);
+}
+
+.profile a {
+    /* Remove sublinhado */
+    text-decoration: none;
+    /* Cor do texto */
+    color: inherit;
+    /* Display block para ocupar todo o espaço */
+    display: block;
+    /* Transição suave */
+    transition: transform 0.3s;
+}
+
+/* Responsividade */
+
+/* Tablets e dispositivos menores (até 1024px) */
+@media (max-width: 1024px) {
+    body {
+        /* Aumenta padding para melhor espaçamento em telas menores */
+        padding: 2rem;
+        /* Permite altura automática para evitar rolagem inesperada */
+        height: auto;
+    }
+    .profiles {
+        /* Reduz gap entre perfis para economizar espaço */
+        gap: 1.5rem;
+    }
+    .profile img {
+        /* Diminui tamanho das imagens para caber melhor */
+        width: 130px;
+        height: 130px;
+    }
+    h1 {
+        /* Reduz tamanho do título */
+        font-size: 2.5rem;
+        /* Ajusta margem inferior */
+        margin-bottom: 1.5rem;
+    }
+}
+
+/* Tablets pequenos e celulares grandes (até 768px) */
+@media (max-width: 768px) {
+    .profiles {
+        /* Muda layout para coluna em telas pequenas */
+        flex-direction: column;
+        /* Reduz gap vertical entre perfis */
+        gap: 1rem;
+    }
+    .profile {
+        /* Perfis ocupam toda largura disponível */
+        width: 100%;
+        /* Limita largura máxima para evitar perfis muito largos */
+        max-width: 260px;
+        /* Centraliza perfis horizontalmente */
+        margin: 0 auto;
+    }
+    .profile img {
+        /* Diminui ainda mais as imagens */
+        width: 120px;
+        height: 120px;
+    }
+    h1 {
+        /* Reduz tamanho do título para telas pequenas */
+        font-size: 2rem;
+    }
+}
+
+/* Celulares pequenos (até 480px) */
+@media (max-width: 480px) {
+    body {
+        /* Reduz padding para maximizar espaço útil */
+        padding: 1rem;
+    }
+    .profile img {
+        /* Tamanho mínimo das imagens para boa visibilidade */
+        width: 100px;
+        height: 100px;
+    }
+    .profile figcaption {
+        /* Reduz tamanho do texto dos nomes */
+        font-size: 1rem;
+    }
+    h1 {
+        /* Tamanho mínimo do título para legibilidade */
+        font-size: 1.8rem;
+    }
+}
